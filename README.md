@@ -47,7 +47,7 @@ Before you begin, ensure you have the following software and packages installed:
 1. Clone the repository:
 
    ```sh
-   git clone https://github.com/prathmeshboratae/CurrencyConverter.git
+   https://github.com/surya61004-commits/Currency-converter.git
 
 2. Navigate to the project directory:
 
